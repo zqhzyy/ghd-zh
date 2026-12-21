@@ -1,0 +1,29 @@
+{
+ "webpack:///./app/src/main-process/authenticated-image-filter.ts": [
+  "Promise"
+ ],
+ "webpack:///./app/src/main-process/ipc-main.ts": [
+  "ReturnType"
+ ],
+ "webpack:///./app/src/main-process/menu/build-default-menu.ts": [
+  "currentZoom : f"
+ ],
+ "webpack:///./app/src/main-process/ordered-webrequest.ts": [
+  "Promise",
+  "public readonly onBeforeRequest: AsyncListenerSet",
+  "public readonly onBeforeSendHeaders: AsyncListenerSet",
+  "public readonly onCompleted: SyncListenerSet",
+  "public readonly onErrorOccurred: SyncListenerSet",
+  "public readonly onHeadersReceived: AsyncListenerSet",
+  "public readonly onResponseStarted: SyncListenerSet",
+  "public readonly onSendHeaders: SyncListenerSet",
+  "Object.entries(headers).reduce"
+ ],
+ "webpack:///./app/src/main-process/squirrel-updater.ts": [
+  "): Promise",
+  "function createShortcut(locations: ShortcutLocations): Promise"
+ ],
+ "webpack:///./app/src/ui/main-process-proxy.ts": [
+  "Promise"
+ ]
+}

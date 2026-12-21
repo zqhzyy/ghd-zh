@@ -1,0 +1,51 @@
+﻿== webpack:///./app/src/models/app-menu.ts (13) ==
+../lib/fatal-error | Check for &updates | Could not retrieve default accelerator | checkbox | function | menu | menuItem | normal | radio | separator | string | submenu | submenuItem
+
+== webpack:///./app/src/ui/repositories-list/repository-list-item.tsx (24) ==
+../../lib/feature-flag | ../../lib/fuzzy-find | ../../models/branch | ../../models/repository | ../lib/highlight-text | ../lib/observable-ref | ../lib/tooltip | ../lib/tooltipped-content | ../octicons | ../octicons/octicons.generated | ./group-repositories | The currently checked out branch is | There are uncommitted changes in this repository | ahead-behind | and | change-indicator-wrapper | classnames | div | icon-for-repository | its tracked branch. | prefix | react | repo-indicators | repository-list-item
+
+== webpack:///./app/src/ui/repositories-list/group-repositories.ts (13) ==
+../../lib/api | ../../lib/compare | ../../lib/endpoint-capabilities | ../../lib/fatal-error | ../../models/branch | ../../models/cloning-repository | ../../models/owner | ../../models/repository | ../lib/filter-list | dotcom | enterprise | other | recent
+
+== webpack:///./app/src/ui/lib/context-menu.ts (23) ==
+.bat | .cmd | .exe | .sh | Copy File Path | Copy Paths | Copy Relative File Path | Copy Relative Paths | Copy file path | Copy paths | Copy relative file path | Copy relative paths | Open in External Editor | Open in Shell | Open in external editor | Open in shell | Open with Default Program | Open with default program | Recycle Bin | Reveal in Finder | Show in Explorer | Show in your File Manager | Trash
+
+== webpack:///./app/src/ui/repositories-list/repository-list-item-context-menu.ts (26) ==
+../../lib/menu-item | ../../models/account | ../../models/repository | ../lib/context-menu | ../main-process-proxy | ./group-repositories | Account | Change | Copy Repo Name | Copy Repo Path | Copy repo name | Copy repo path | Create | New Worktree… | New worktree… | Remove | Remove Alias | Remove alias | Remove… | Repository Settings… | Repository settings… | Show Worktrees | Show worktrees | View on GitHub | checkbox | separator
+
+== webpack:///./app/src/ui/repositories-list/repositories-list.tsx (55) ==
+../../lib/fatal-error | ../../lib/feature-flag | ../../lib/fuzzy-find | ../../lib/menu-item | ../../lib/path | ../../models/account | ../../models/branch | ../../models/popup | ../../models/repository | ../dispatcher | ../keyboard-shortcut/keyboard-shortcut | ../lib/button | ../lib/filter-list | ../lib/section-filter-list | ../lib/tooltipped-content | ../octicons | ../octicons/octicons.generated | ../repositories-list/repository-list-item-context-menu | ./group-repositories | ./repository-list-item | Add Existing Repository… | Add existing repository… | ArrowDown | Clone Repository… | Clone repository… | Create New Repository… | Create new repository… | Ctrl | Other | Recent | Shift | The currently checked out branch is | ahead-behind | and | blankslate-image | change-indicator-wrapper | div | dotcom | enterprise | filter-list-group-header | its tracked branch. | kbd-shortcut | label | memoize-one | new-repository-button | no-items no-results-found | other | protip | react | recent | repository-list | repository-list-item-tooltip list-item-tooltip | s two types of selection at play here. There | static/empty-no-repo.svg | title
+
+== webpack:///./app/src/ui/app-menu/menu-list-item.tsx (17) ==
+../../lib/menu-item | ../../models/app-menu | ../lib/access-text | ../octicons | ../octicons/octicons.generated | checkbox | classnames | icon | label | menu-item | menuitem | menuitemradio | radio | react | separator | submenu-arrow | submenuItem
+
+== webpack:///./app/src/ui/app-menu/menu-pane.tsx (22) ==
+../../lib/fatal-error | ../../models/app-menu | ../lib/list | ./menu-list-item | ArrowDown | ArrowUp | End | Enter | Home | Unsupported key | classnames | down | first | hover | keyboard | last | menu | menu-pane | mouseclick | react | separator | up
+
+== webpack:///./app/src/ui/app-menu/app-menu.tsx (16) ==
+../../models/app-menu | ../dispatcher | ../lib/list | ./menu-pane | ArrowLeft | ArrowRight | Enter | Escape | app-menu-foldout | d expect for a  | item-executed | keyboard | react | separator | submenuItem | t have an id it
+
+== webpack:///./app/src/ui/branches/branch-list-item-context-menu.tsx (12) ==
+../../lib/menu-item | ../../models/branch | ../main-process-proxy | Checkout in New Worktree… | Checkout in new worktree… | Copy Branch Name | Copy branch name | Delete… | Rename… | View Branch on GitHub | View Pull Request on GitHub | separator
+
+== webpack:///./app/src/ui/branches/branch-list.tsx (36) ==
+../../lib/fatal-error | ../../lib/format-date | ../../lib/fuzzy-find | ../../lib/git/log | ../../lib/menu-item | ../../models/branch | ../../models/repository | ../lib/button | ../lib/filter-list | ../lib/list | ../lib/section-filter-list | ../lib/text-box | ./branch-list-item-context-menu | ./group-branches | ./no-branches | Default Branch | Default branch | New Branch | New branch | Other Branches | Other branches | Recent Branches | Recent branches | branches-list | branches-list-content filter-list-group-header | branches-list-item-tooltip list-item-tooltip | commitAuthorDates | default | full | label | memoize-one | new-branch-button | other | react | recent | short
+
+== webpack:///./app/src/ui/branches/pull-request-list-item-context-menu.tsx (4) ==
+../../lib/menu-item | Checkout in New Worktree… | Checkout in new worktree… | View Pull Request on GitHub
+
+== webpack:///./app/src/ui/branches/branch-list-item.tsx (18) ==
+../../lib/drag-and-drop-manager | ../../lib/feature-flag | ../../lib/format-date | ../../lib/fuzzy-find | ../../models/drag-drop | ../../models/formatting-preferences | ../lib/highlight-text | ../lib/tooltipped-content | ../octicons | ../octicons/octicons.generated | ../relative-time | branches-list-item | classnames | description | div | drop-target | icon | react
+
+== webpack:///./app/src/ui/worktrees/worktree-list-item-context-menu.ts (9) ==
+../../lib/menu-item | ../main-process-proxy | Copy Worktree Name | Copy Worktree Path | Copy worktree name | Copy worktree path | Delete… | Rename… | separator
+
+== webpack:///./app/src/ui/app-menu/app-menu-bar-button.tsx (18) ==
+../../models/app-menu | ../dispatcher | ../toolbar | ./app-menu | ./menu-list-item | ArrowDown | Escape | closed | focus trap | item-executed | keyboard | menu | menuitem | open | pointer | react | t be re-used. It | tabbable
+
+== webpack:///./app/src/ui/app-menu/app-menu-bar.tsx (21) ==
+../../lib/app-state | ../../models/app-menu | ../dispatcher | ./app-menu-bar-button | Application menu | ArrowLeft | ArrowRight | Escape | app-menu-bar | focusin | focusout | item-executed | keyboard | menubar | next | pointer | previous | react | submenuItem | t tell whether we | ve only gotten the 
+
+== webpack:///./app/src/ui/history/compare-branch-list-item.tsx (17) ==
+../../lib/format-number | ../../lib/fuzzy-find | ../../lib/stores/ahead-behind-store | ../../models/branch | ../../models/repository | ../lib/highlight-text | ../lib/tooltipped-content | ../octicons | ../octicons/octicons.generated | branch-commit-counter | branch-commit-counter-item | branches-list-item | div | event-kit | icon | ll load one asynchronously now, otherwise we | react
+

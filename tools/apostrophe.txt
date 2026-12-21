@@ -1,0 +1,397 @@
+﻿[provider] in webpack:///./app/node_modules/@xterm/xterm/lib/xterm.js: 1|(i?1:0)}constructor(){this._providers=Object.create(null),this._ac
+[secret] in webpack:///./app/node_modules/dugite/build/lib/errors.js: [.\\s\\S]+Push cannot contain secrets': GitError.PushWithSecretDet
+[secret] in webpack:///./app/node_modules/prop-types/factoryWithThrowingShims.js: Name, location, propFullName, secret) {\n    if (secret === ReactPr
+[what] in webpack:///./app/node_modules/pump/index.js: troy just do .end - .abort is what we want\n\n    if (isFn(stream.
+[provider] in webpack:///./app/node_modules/react-dom/cjs/react-dom.production.min.js: :60114,$b=z?Symbol.for("react.provider"):60109,ac=z?Symbol.for("reac
+[provider] in webpack:///./app/node_modules/react/cjs/react.production.min.js: ):60114,v=n?Symbol.for("react.provider"):60109,w=n?Symbol.for("react
+[what] in webpack:///./app/node_modules/semver/semver.js: any that are not relevant for whatever reason\n    return c.lengt
+[what] in webpack:///./app/node_modules/signal-exit/index.js: infinite listeners.\n// I know what you're about to say.  But lit
+[what] in webpack:///./app/node_modules/react-dom/index.js: uldn't crash React, no matter what.\n    // We should still repor
+[what] in webpack:///./app/src/lib/logging/renderer/install.ts: ts for more
+\n * details about what transports we set up.
+\n */
+\nf
+[Let] in webpack:///./app/node_modules/react-transition-group/esm/Transition.js: d'` stage once it's complete. Let's take\n * the following examp
+[what] in webpack:///./app/node_modules/react-transition-group/esm/CSSTransition.js: nother. Most notably, this is what makes it possible for us to a
+[what] in webpack:///./app/src/lib/app-state.ts:  *
+\n   * The semantics around what constitutes an open menu and 
+[provider] in webpack:///./app/src/lib/app-state.ts: user-configured Copilot model providers (BYOK). Empty when
+\n   * the
+[Let] in webpack:///./app/node_modules/date-fns/_lib/format/lightFormatters.js:                       |\n *\n * Letters marked by * are not imple
+[Let] in webpack:///./app/node_modules/date-fns/_lib/format/formatters.js: (aliases)             |\n *\n * Letters marked by * are not imple
+[what] in webpack:///./app/src/lib/format-date.ts: throw because it doesn't know what to do with the
+\n    // format
+[what] in webpack:///./app/src/lib/api.ts: .
+\n *
+\n * If you are not sure what is returned as part of an API
+[provider] in webpack:///./app/src/lib/api.ts: static setTokenProvider(
+\n    provider: (endpoint: string, token: st
+[secret] in webpack:///./app/src/lib/api.ts: ypassReasonType } from '../ui/secret-scanning/bypass-push-protecti
+[what] in webpack:///./app/src/models/tip.ts: 
+\n   * Typically this will be whatever `init.defaultBranch` is s
+[what] in webpack:///./app/src/models/app-menu.ts: nd Electron.MenuItem takes on whatever
+\n  // properties was defi
+[what] in webpack:///./app/src/models/diff/diff-line.ts: /** indicate what a line in the diff represents
+[what] in webpack:///./app/src/models/diff/diff-selection.ts: n of how many lines exists or what
+\n   * it is that is being sel
+[provider] in webpack:///./app/src/models/popup.ts: ditCopilotBYOKProvider
+\n      provider: IBYOKProvider | null
+\n    }
+[secret] in webpack:///./app/src/models/popup.ts: ecretScanResult } from '../ui/secret-scanning/push-protection-erro
+[Let] in webpack:///./app/node_modules/react-virtualized/dist/es/MultiGrid/MultiGrid.js: flow: 'visible',\n          // Let :focus outline show through\n 
+[what] in webpack:///./app/node_modules/react-virtualized/dist/es/MultiGrid/MultiGrid.js:  cells.\n      // This mirrors what Grid does,\n      // And preve
+[what] in webpack:///./app/src/ui/lib/list/list-row.tsx: d keyUp events to track
+\n  // what the user did to get the row i
+[secret] in webpack:///./app/src/lib/oauth-token.ts: ClientID,
+\n            client_secret: ClientSecret,
+\n            .
+[what] in webpack:///./app/node_modules/@github/copilot-sdk/dist/generated/rpc.js: ns, without writing files and whatever its kind. The runtime ret
+[provider] in webpack:///./app/node_modules/@github/copilot-sdk/dist/generated/rpc.js: current account and its model providers are used.\n       *\n       * 
+[secret] in webpack:///./app/node_modules/@github/copilot-sdk/dist/generated/rpc.js: \n    /** @experimental */\n    secrets: {\n      /**\n       * Regist
+[provider] in webpack:///./app/node_modules/@github/copilot-sdk/dist/telemetry.js: sync function getTraceContext(provider) {\n  if (!provider) return {}
+[Let] in webpack:///./app/node_modules/@github/copilot-sdk/dist/sessionFsProvider.js: // meaningful for SQL errors. Letting exceptions propagate pres
+[provider] in webpack:///./app/node_modules/@github/copilot-sdk/dist/sessionFsProvider.js: nction createSessionFsAdapter(provider) {\n  return {\n    readFile: a
+[provider] in webpack:///./app/node_modules/@github/copilot-sdk/dist/session.js: delete this.clientSessionApis.providerToken;\n    delete this.clientS
+[secret] in webpack:///./app/node_modules/@github/copilot-sdk/dist/host.js: stener. Treat this value as a secret. */\n  token;\n  /** Legacy sep
+[provider] in webpack:///./app/node_modules/@github/copilot-sdk/dist/client.js: n extractBearerTokenProviders(provider, providers) {\n  const callbac
+[what] in webpack:///./app/src/lib/copilot-conflict-resolution.ts: sembled file content. This is what the rest of
+\n * the app (UI, 
+[what] in webpack:///./app/src/lib/hooks/get-shell.ts:  as bash.exe which is
+\n    // what it would be set to if a user 
+[s default branch] in webpack:///./app/src/lib/git/core.ts: `The branch is the repository's default branch and cannot be deleted.`
+\n    
+[what] in webpack:///./app/src/lib/copilot-conflict-context.ts: whole-file cap, this measures what we actually send to the model
+[Let] in webpack:///./app/src/lib/copilot-in-memory-session-fs-provider.ts: ators
+\n  }
+\n
+\n  const [, driveLetter, pathWithoutDrive = ''] = 
+[all set] in webpack:///./app/src/lib/stores/copilot-store.ts: throw the first failure after all settle
+\n        let firstError: E
+[what] in webpack:///./app/src/lib/stores/copilot-store.ts: om there to stay in sync with whatever the SDK currently
+\n * acc
+[provider] in webpack:///./app/src/lib/stores/copilot-store.ts: /copilot-in-memory-session-fs-provider'
+\nimport { getCopilotRuntimeP
+[provider] in webpack:///./app/src/lib/copilot/byok.ts: ntication mode used by a BYOK provider. `none` is allowed for local
+[secret] in webpack:///./app/src/lib/copilot/byok.ts: d)
+\n}
+\n
+\n/** Stores the given secret in the OS keychain for the gi
+[provider] in webpack:///./app/src/lib/copilot/conflict-resolution-model.ts: kind === 'byok') {
+\n    const provider = byokProviders.find(p => p.i
+[what] in webpack:///./app/src/lib/editors/win32.ts: since it doesn't always match what is between () in the /JetBrai
+[what] in webpack:///./app/src/lib/diff-parser.ts:  or compiled differently than what it appears. More info:
+\n * ht
+[what] in webpack:///./app/src/lib/git/reset.ts: arked for commit) and reports what has not been updated.
+\n   * T
+[what] in webpack:///./app/src/lib/git/update-index.ts:  index. This behavior matches what `git add` would do in a simil
+[what] in webpack:///./app/src/lib/git/diff.ts: rge-base for a file
+\n * (Show what would be the result of merge)
+[what] in webpack:///./app/src/lib/parse-pac-string.ts: a
+\n * special situation since what we get from Electron isn't th
+[what] in webpack:///./app/src/lib/git/environment.ts: te operations it's well known what the primary remote
+\n * url is
+[Let] in webpack:///./app/src/lib/git/branch.ts: e push is going to fail
+\n  // Let this propagate and leave it t
+[what] in webpack:///./app/src/lib/git/branch.ts: emove our remote ref which is what would
+\n  // happen if the pus
+[what] in webpack:///./app/src/lib/git/submodule.ts: are upfront, or
+\n          // what does git have to do with them
+[what] in webpack:///./app/src/lib/helpers/default-branch.ts: guration variable which holds what
+\n * branch name Git will use 
+[what] in webpack:///./app/src/lib/git/fetch.ts:  to update
+\n      // which is what we expect will happen
+\n      
+[what] in webpack:///./app/src/lib/git/for-each-ref.ts: 42 for
+\n  // discussion about what needs to change
+\n  const resu
+[Let] in webpack:///./app/src/lib/git/remote.ts:  [...names].sort()) {
+\n    // Let Git select the first fetch UR
+[what] in webpack:///./app/src/lib/git/rev-list.ts:  rebase` initially determines what will be applied to
+\n * the re
+[what] in webpack:///./app/src/lib/git/cherry-pick.ts: operation, it does not matter what order the commits
+\n * appear.
+[what] in webpack:///./app/src/lib/git/var.ts: * instance. This differs from what's stored in the user.name
+\n *
+[Let] in webpack:///./app/src/lib/stores/git-store.ts: mit(commit: Commit) {
+\n    // Let's be safe about this since it
+[what] in webpack:///./app/src/lib/stores/git-store.ts: w (I mean, we're fairly sure) what the separator character
+\n    
+[what] in webpack:///./app/src/lib/find-default-branch.ts: \n  }
+\n
+\n  // When determining what the default branch is we give
+[what] in webpack:///./app/src/lib/stores/updates/changes-state.ts: tory is no longer conflicted, what do we think happened?
+\n  if (
+[what] in webpack:///./app/src/lib/stores/helpers/find-branch-name.ts:  reasonable approximation for what would happen if the
+\n * user 
+[what] in webpack:///./app/src/lib/stores/helpers/tutorial-assessor.ts: l
+\n  ) {}
+\n
+\n  /** Determines what step the user needs to comple
+[what] in webpack:///./app/src/lib/stores/helpers/create-tutorial-repository.ts: e you can communicate ` +
+\n  `what your project is and how to us
+[what] in webpack:///./app/src/models/multi-commit-operation.ts:   * Examples:
+\n   *  Rebase - what branch to rebase commits from
+[what] in webpack:///./app/src/lib/ci-checks/ci-checks.ts: es so we should
+\n    // clear whatever info we've got for this r
+[Let] in webpack:///./app/node_modules/re2js/build/index.esm.js: these unary expressions.\n  // Letting them call simplify1 makes
+[what] in webpack:///./app/node_modules/re2js/build/index.esm.js: xp parse tree.\n  // It is somewhat arbitrarily chosen, but the i
+[what] in webpack:///./app/src/lib/helpers/repo-rules.ts: because
+\n    // we don't know what will happen when they push
+\n 
+[write access to] in webpack:///./app/src/lib/stores/app-store.ts:   // If the user doesn't have write access to the repository
+\n      // it d
+[Let] in webpack:///./app/src/lib/stores/app-store.ts: h.name,
+\n      })
+\n
+\n      // Let's say that a push takes rough
+[what] in webpack:///./app/src/lib/stores/app-store.ts:   })
+\n  }
+\n
+\n  /** Figure out what step of the tutorial the user
+[provider] in webpack:///./app/src/lib/stores/app-store.ts: the user deletes/edits a BYOK provider through
+\n    // the popup sta
+[secret] in webpack:///./app/src/lib/stores/app-store.ts: ssReasonType } from '../../ui/secret-scanning/bypass-push-protecti
+[what] in webpack:///./app/src/lib/stores/repositories-store.ts: nvalidates it, so callers say what it is
+\n   * now, or `undefine
+[what] in webpack:///./app/src/ui/lib/enterprise-validate-url.ts: irly
+\n  // relaxed here about what we accept for the server name
+[what] in webpack:///./app/src/lib/stores/pull-request-store.ts: )
+\n
+\n    // In order to avoid what would otherwise be a very exp
+[secret] in webpack:///./app/src/lib/stats/stats-store.ts: dBySecretScanningCount: 0,
+\n  secretsDetectedOnPushCount: 0,
+\n  se
+[find that repository] in webpack:///./app/src/ui/repositories-list/repositories-list.tsx: ssName="title">Sorry, I can't find that repository</div>
+\n
+\n        <div classNa
+[what] in webpack:///./app/src/ui/ui-view.tsx: itory />.
+\n *
+\n * Examples of what's not a View include the Chan
+[what] in webpack:///./app/node_modules/@floating-ui/dom/dist/floating-ui.dom.mjs: ding rect now with\n        // what it was at the time we created
+[provider] in webpack:///./app/src/ui/autocompletion/autocompleting-text-input.tsx:    * A list of autocompletion providers that should be enabled for t
+[what] in webpack:///./app/src/ui/autocompletion/autocompletion-provider.ts: r the given text. The text is whatever was
+\n   * captured in the
+[provider] in webpack:///./app/src/ui/autocompletion/autocompletion-provider.ts: rotocol for an autocompletion provider. */
+\nexport interface IAutoco
+[provider] in webpack:///./app/src/ui/autocompletion/emoji-autocompletion-provider.tsx: string was empty, causing the provider to return
+\n   * all possible 
+[what] in webpack:///./app/src/ui/autocompletion/issues-autocompletion-provider.tsx:  the selected item is
+\n    // what stands in for focus here. The
+[provider] in webpack:///./app/src/ui/autocompletion/issues-autocompletion-provider.tsx:  60
+\n
+\n/** The autocompletion provider for issues in a GitHub reposi
+[Let] in webpack:///./app/src/ui/lib/avatar.tsx: etConnected = () => {
+\n    // Let's assume us being offline was
+[what] in webpack:///./app/src/ui/lib/avatar.tsx: ent | null
+\n
+\n  /**
+\n   * The what dimensions of avatar the comp
+[provider] in webpack:///./app/src/ui/autocompletion/user-autocompletion-provider.tsx: 
+\n}
+\n
+\n/** The autocompletion provider for user mentions in a GitHub
+[provider] in webpack:///./app/src/ui/autocompletion/branch-autocompletion-provider.tsx: ber>
+\n}
+\n
+\n/** Autocompletion provider for git branches. */
+\nexport 
+[what] in webpack:///./app/src/ui/lib/author-input/author-input.tsx:  this
+\n   * prop changes from what's propagated through onAuthor
+[provider] in webpack:///./app/src/ui/lib/author-input/author-input.tsx: *
+\n   * The user autocomplete provider to use when searching for sub
+[what] in webpack:///./app/src/ui/dialog/dialog.tsx: n. We use this as a proxy for what macOS HIG calls
+\n   *     "de
+[what] in webpack:///./app/src/ui/dialog/ok-cancel-button-group.tsx: hat safe button to be
+\n    // what gets clicked if the user subm
+[what] in webpack:///./app/src/ui/lib/ref.tsx: nt _may_ differs depending on what context
+\n * it appears in the
+[s default branch] in webpack:///./app/src/ui/repository-settings/fork-contribution-target-description.tsx: Repository.fullName}</strong>'s default branch.
+\n      </li>
+\n      <li>
+\n  
+[what] in webpack:///./app/src/ui/lib/identifier-rules.ts: rely of these characters
+\n// (what Git calls crud) but as long a
+[what] in webpack:///./app/src/ui/repository-settings/repository-settings.tsx:  if it will be different from what we have stored
+\n    if (
+\n   
+[what] in webpack:///./app/src/ui/lib/toggletipped-content.tsx: ooltips content as a string - whatever needs to be
+\n   * communi
+[write access to] in webpack:///./app/src/ui/changes/commit-message.tsx: g}>
+\n          You don't have write access to <strong>{repository.name}</st
+[what] in webpack:///./app/src/ui/changes/commit-message.tsx: nch but who knows
+\n        // what fun and exciting edge cases t
+[provider] in webpack:///./app/src/ui/changes/commit-message.tsx: ssageAutoCompleteProvider(
+\n  providers: ReadonlyArray<IAutocompleti
+[re done] in webpack:///./app/src/ui/lib/path-text.tsx: vailableWidth) {
+\n      // We're done, the entire path fits
+\n      
+[Let] in webpack:///./app/src/ui/lib/path-text.tsx:    // not doing so right now. Let's make sure we do by keeping 
+[what] in webpack:///./app/src/ui/lib/path-text.tsx: f
+\n    // not we'll just take what we've got (could be nothing) 
+[what] in webpack:///./app/src/ui/diff/syntax-highlighting/index.ts: e diff.ts) we need to look at what's
+\n    // actually committed 
+[what] in webpack:///./app/src/ui/diff/diff-contents-warning.tsx:  or compiled differently than what appears below. To
+\n          
+[what] in webpack:///./app/src/ui/suggested-actions/suggested-action.tsx: 
+\n   * An image to illustrate what this component's action does
+[what] in webpack:///./app/src/ui/diff/seamless-diff-switcher.tsx: om git;
+\n    // we just apply what the parent gave us (once it c
+[what] in webpack:///./app/src/ui/changes/filter-changes-logic.ts: visible regardless of
+\n    // what they are.
+\n    if (fileIdsInc
+[what] in webpack:///./app/src/ui/changes/filter-changes-list.tsx: on't want to
+\n    // restrict what the user can do at all
+\n    c
+[provider] in webpack:///./app/src/ui/changes/filter-changes-list.tsx: e
+\n
+\n  /** The autocompletion providers available to the repository.
+[what] in webpack:///./app/src/ui/changes/sidebar.tsx: tion toggle despite no file - what?')
+\n      return
+\n    }
+\n
+\n  
+[what] in webpack:///./app/src/ui/toolbar/button.tsx:  along with information about what
+\n   * operation is currently 
+[what] in webpack:///./app/src/ui/toolbar/dropdown.tsx:  along with information about what
+\n   * operation is currently 
+[what] in webpack:///./app/src/ui/toolbar/push-pull-button.tsx: ponent sets the focus back to what ever was in the
+\n   * `docume
+[find that branch] in webpack:///./app/src/ui/branches/no-branches.tsx: ssName="title">Sorry, I can't find that branch</div>
+\n
+\n          <div class
+[find that pull request] in webpack:///./app/src/ui/branches/no-pull-requests.tsx: ssName="title">Sorry, I can't find that pull request!</div>
+\n    } else if (this.p
+[all set] in webpack:///./app/src/ui/branches/no-pull-requests.tsx: <div className="title">You're all set!</div>
+\n          <div classN
+[what] in webpack:///./app/src/lib/markdown-filters/commit-mention-filter.ts: /**
+\n   * Method to determine what kind of link to make dependin
+[Let] in webpack:///./app/node_modules/dompurify/dist/purify.es.mjs: getter exists on the chain.\n* Lets a caller fall back to a dire
+[what] in webpack:///./app/node_modules/dompurify/dist/purify.es.mjs: all started and no longer is, whatever removed\n	* or moved it.\n	
+[what] in webpack:///./app/src/ui/branches/branches-container.tsx: to check the app state to see what action is being
+\n   * perform
+[re done] in webpack:///./app/src/ui/app-menu/app-menu-bar.tsx: to clear it out as soon as we're done with it.
+\n   */
+\n  private st
+[what] in webpack:///./app/src/ui/suggested-actions/dropdown-suggested-action.tsx: 
+\n   * An image to illustrate what this component's action does
+[what] in webpack:///./app/src/ui/changes/no-changes.tsx: ether a menu item is enabled, what its
+\n * keyboard shortcut is 
+[what] in webpack:///./app/src/ui/lib/commit-attribution.tsx: tting the content as close to what
+\n * GitHub.com does as possib
+[secret] in webpack:///./app/src/ui/dispatcher/error-handlers.ts: SecretScanResult,
+\n} from '../secret-scanning/push-protection-erro
+[re done] in webpack:///./app/src/ui/tutorial/tutorial-panel.tsx:    changes you made. When you’re done, click the blue Commit button
+[re done] in webpack:///./app/src/ui/tutorial/done.tsx:     <h1 ref={this.header}>You're done!</h1>
+\n              <p>
+\n   
+[what] in webpack:///./app/src/ui/tutorial/done.tsx:          some suggestions for what to do next.
+\n              </
+[provider] in webpack:///./app/src/ui/lib/ref-name-text-box.tsx: \n   * Optional autocompletion provider. When provided, the text inpu
+[secret] in webpack:///./app/src/ui/lib/configure-git-user.tsx:  the user won't ever know our secret.
+\n    const author = new Comm
+[what] in webpack:///./app/src/ui/welcome/welcome.tsx: f determination about
+\n    // what's going on in the sign in flo
+[what] in webpack:///./app/src/ui/banners/update-available.tsx: Click={this.showReleaseNotes}>what's new</LinkButton> or{' '}
+\n 
+[s default branch] in webpack:///./app/src/ui/preferences/git.tsx: scription">
+\n          GitHub's default branch name is <Ref>main</Ref>. You 
+[provider] in webpack:///./app/src/ui/lib/copilot-model-picker.tsx: dels.length > 0) {
+\n    const providerName = 'GitHub Copilot'
+\n    c
+[provider] in webpack:///./app/src/ui/preferences/copilot-user-settings.tsx: opilot settings with optional provider management. */
+\nexport class 
+[provider] in webpack:///./app/src/ui/preferences/copilot-custom-providers-dialog.tsx: dersDialogProps {
+\n  readonly providers: ReadonlyArray<IBYOKProvider
+[provider] in webpack:///./app/src/ui/copilot/edit-byok-provider-dialog.tsx: ing a new one. */
+\n  readonly provider: IBYOKProvider | null
+\n  read
+[secret] in webpack:///./app/src/ui/copilot/edit-byok-provider-dialog.tsx: provider: IBYOKProvider,
+\n    secret: string | null | undefined
+\n 
+[provider] in webpack:///./app/src/ui/copilot/edit-byok-model-dialog.tsx: xisting model IDs in the same provider, used to detect duplicates.
+\n
+[provider] in webpack:///./app/src/ui/copilot/confirm-delete-byok-provider-dialog.tsx: iderDialogProps {
+\n  readonly provider: IBYOKProvider
+\n  readonly on
+[secret] in webpack:///./app/src/ui/copilot/confirm-delete-byok-provider-dialog.tsx:  local storage and any stored secret is purged
+\n * from the OS key
+[what] in webpack:///./app/src/ui/add-repository/create-repository.tsx: ate if the full path is still what we were checking.
+\n    this.s
+[what] in webpack:///./app/src/lib/find-account.ts: rategies to try to figure out what account we
+\n  // should use t
+[find that repository] in webpack:///./app/src/ui/clone-repository/clone-repository.tsx:  Error(
+\n        `We couldn't find that repository. Check that you are logged in
+[what] in webpack:///./app/src/ui/clone-repository/clone-repository.tsx: ng: true })
+\n
+\n    // Capture what's being cloned before going a
+[what] in webpack:///./app/src/ui/lib/vertical-segmented-control/vertical-segmented-control.tsx: cription
+\n   * which explains what the consequences of selecting
+[what] in webpack:///./app/src/ui/install-git/install.tsx: wants to continue
+\n   * doing whatever they're doing.
+\n   */
+\n  
+[Let] in webpack:///./app/src/ui/copilot-app/copilot-app-not-found-dialog.tsx:         Already installed it? Let us know where in{' '}
+\n      
+[what] in webpack:///./app/src/ui/untrusted-certificate/untrusted-certificate.tsx:          If you are unsure of what to do, cancel and contact you
+[Let] in webpack:///./app/src/ui/no-repositories/no-repositories-view.tsx: \n        <section aria-label="Let's get started!">
+\n          <
+[what] in webpack:///./app/src/ui/terms-and-conditions/terms-and-conditions.tsx:  information. You may control what
+\n            information the 
+[what] in webpack:///./app/src/lib/desktop-fake-repository.ts: Text` component needs to know what
+\n// repo to link issues again
+[write access to] in webpack:///./app/src/ui/forks/create-fork-dialog.tsx: `It looks like you don’t have write access to `}
+\n          <strong>{reposi
+[provider] in webpack:///./app/src/ui/commit-message/commit-message-dialog.tsx:    * A list of autocompletion providers that should be enabled for t
+[find that remote branch] in webpack:///./app/src/ui/open-pull-request/open-pull-request-header.tsx:             <p>Sorry, I can't find that remote branch.</p>
+\n                <p>You 
+[secret] in webpack:///./app/src/ui/secret-scanning/push-protection-error-location.tsx: orLocationProps {
+\n  readonly secret: ISecretScanResult
+\n}
+\n
+\ninte
+[secret] in webpack:///./app/src/ui/secret-scanning/push-protection-error-dialog.tsx: ts the location of a detected secret detected on push  */
+\nexport 
+[secret] in webpack:///./app/src/ui/secret-scanning/bypass-push-protection-dialog.tsx: ctionDialogProps {
+\n  /** The secret to be bypassed */
+\n  readonly
+[provider] in webpack:///./app/src/ui/worktrees/add-worktree-dialog.tsx: pletion/branch-autocompletion-provider'
+\nimport memoizeOne from 'mem
+[provider] in webpack:///./app/src/ui/app.tsx: './preferences/copilot-custom-providers-dialog'
+\nimport { EditCopilo
+[secret] in webpack:///./app/src/ui/app.tsx: ectionErrorDialog,
+\n} from './secret-scanning/push-protection-erro
+[re done] in webpack:///./app/src/lib/stores/api-repositories-store.ts:  remaining in the map once we're done loading we can assume have be
+[what] in webpack:///./app/src/lib/stores/api-repositories-store.ts: is account so we return
+\n  // whatever was provided to us such t
+[what] in webpack:///./app/src/lib/stores/commit-status-store.ts: ppen, but if it did just keep what we have
+\n          mapped.pus
+[secret] in webpack:///./app/src/lib/trampoline/trampoline-ui-helper.ts: ecretResponse = {
+\n  readonly secret: string | undefined
+\n  readon
+[secret] in webpack:///./app/src/lib/ssh/ssh-key-passphrase.ts: will always be the trampoline secret for the
+\n *                  
+[secret] in webpack:///./app/src/lib/ssh/ssh-user-password.ts: will always be the trampoline secret for the
+\n *                  
+[Let] in webpack:///./app/src/lib/trampoline/trampoline-askpass-handler.ts: t(keyPath)) {
+\n    const driveLetter = keyPath[1]
+\n    keyPath 
+[secret] in webpack:///./app/src/lib/trampoline/trampoline-askpass-handler.ts: n undefined
+\n  }
+\n
+\n  const { secret: passphrase, storeSecret: sto
+[what] in webpack:///./app/src/ui/index.tsx: tead of just blindly trusting what's set in
+\n// the current envi
+[secret] in webpack:///./app/src/ui/index.tsx: 
+\n  discardChangesHandler,
+\n  secretScanningPushProtectionErrorHan
+[secret] in webpack:///./app/src/lib/stats/stats-database.ts: f times a push was blocked by secret scanning */
+\n  readonly pushB
+[what] in webpack:///./app/src/lib/stores/updates/update-remote-url.ts: we don't
+\n  // want to change what they've done just to be safe
+[what] in webpack:///./app/src/lib/git/reorder.ts: mit` array and not trust that what was sent is in the
+\n         
+[what] in webpack:///./app/src/lib/git/squash.ts: ash` array and not trust that what was sent is in the
+\n         
+[provider] in webpack:///./app/src/ui/dispatcher/dispatcher.ts: 
+\n   * Add a new BYOK Copilot provider. The secret (API key / bearer
+[secret] in webpack:///./app/src/ui/dispatcher/dispatcher.ts: { BypassReasonType } from '../secret-scanning/bypass-push-protecti

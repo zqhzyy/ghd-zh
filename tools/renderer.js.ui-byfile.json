@@ -1,0 +1,1250 @@
+{
+ "webpack:///./app/src/ui/about/about.tsx": [
+  "Quit and Install Update",
+  "Supported operating systems",
+  "Looking for the latest features?",
+  "Beta Channel",
+  "release notes",
+  "Terms and Conditions",
+  "License and Open Source Notices",
+  "Responsible use of Copilot in GitHub Desktop",
+  "Checking for updates…",
+  "Downloading update…",
+  "An update has been downloaded and is ready to be installed.",
+  "GitHub Desktop"
+ ],
+ "webpack:///./app/src/ui/account-picker.tsx": [
+  "): ReadonlyArray",
+  "Account"
+ ],
+ "webpack:///./app/src/ui/acknowledgements/acknowledgements.tsx": [
+  "const licenseParagraph = (",
+  "GitHub Desktop",
+  "GitHub",
+  "GitHub Desktop also distributes these libraries:",
+  "License and Open Source Notices"
+ ],
+ "webpack:///./app/src/ui/add-repository/add-existing-repository.tsx": [
+  "If you trust the owner of the directory you can",
+  "This directory does not appear to be a Git repository.",
+  "create a repository",
+  "Choose…",
+  "repository path"
+ ],
+ "webpack:///./app/src/ui/add-repository/create-repository.tsx": [
+  "The directory",
+  "add this repository",
+  "Learn about submodules.",
+  "This directory contains a",
+  "README.md",
+  "The repository will be created at",
+  "License",
+  "Description",
+  "Initialize this repository with a README"
+ ],
+ "webpack:///./app/src/ui/app-error.tsx": [
+  "Files that exceed the limit",
+  "https://gh.io/lfs",
+  "Would you like to retry cloning"
+ ],
+ "webpack:///./app/src/ui/app-menu/app-menu-bar.tsx": [
+  "Application menu"
+ ],
+ "webpack:///./app/src/ui/app.tsx": [
+  "Review and edit the generated message carefully before use.",
+  "No repository selected"
+ ],
+ "webpack:///./app/src/ui/autocompletion/autocompleting-text-input.tsx": [
+  "readonly items: ReadonlyArray",
+  "extends React.Component",
+  "&nbsp;"
+ ],
+ "webpack:///./app/src/ui/autocompletion/autocompletion-provider.ts": [
+  "extends AutocompletingTextInput"
+ ],
+ "webpack:///./app/src/ui/autocompletion/branch-autocompletion-provider.tsx": [
+  "public constructor(allBranches: ReadonlyArray"
+ ],
+ "webpack:///./app/src/ui/autocompletion/build-autocompletion-providers.ts": [
+  "): IAutocompletionProvider"
+ ],
+ "webpack:///./app/src/ui/autocompletion/emoji-autocompletion-provider.tsx": [
+  "public constructor(emoji: Map"
+ ],
+ "webpack:///./app/src/ui/autocompletion/issues-autocompletion-provider.tsx": [
+  "&nbsp;"
+ ],
+ "webpack:///./app/src/ui/autocompletion/user-autocompletion-provider.tsx": [
+  "Search for user"
+ ],
+ "webpack:///./app/src/ui/banners/banner.tsx": [
+  "Dismiss this message"
+ ],
+ "webpack:///./app/src/ui/banners/cherry-pick-conflicts-banner.tsx": [
+  "View conflicts"
+ ],
+ "webpack:///./app/src/ui/banners/conflicts-found-banner.tsx": [
+  "target-branch-name",
+  "*  - cherry-picking onto",
+  "*  - squashing commits on",
+  "View conflicts"
+ ],
+ "webpack:///./app/src/ui/banners/merge-conflicts-banner.tsx": [
+  "View conflicts"
+ ],
+ "webpack:///./app/src/ui/banners/open-thank-you-card.tsx": [
+  "Open Your Card",
+  "Throw It Away"
+ ],
+ "webpack:///./app/src/ui/banners/os-version-no-longer-supported-banner.tsx": [
+  "Support details"
+ ],
+ "webpack:///./app/src/ui/banners/rebase-conflicts-banner.tsx": [
+  "View conflicts"
+ ],
+ "webpack:///./app/src/ui/banners/success-banner.tsx": [
+  "Undo"
+ ],
+ "webpack:///./app/src/ui/banners/update-available.tsx": [
+  "restart GitHub Desktop",
+  "what's new",
+  "dismiss",
+  "important updates"
+ ],
+ "webpack:///./app/src/ui/branches/branch-list.tsx": [
+  "Full Name:",
+  "Last Modified:"
+ ],
+ "webpack:///./app/src/ui/branches/branch-select.tsx": [
+  "base:"
+ ],
+ "webpack:///./app/src/ui/branches/branches-container.tsx": [
+  "readonly pullRequests: ReadonlyArray",
+  "Choose a branch to merge into",
+  "Branches"
+ ],
+ "webpack:///./app/src/ui/branches/group-branches.ts": [
+  "): ReadonlyArray"
+ ],
+ "webpack:///./app/src/ui/branches/no-branches.tsx": [
+  "Sorry, I can't find that branch",
+  "Do you want to create a new branch instead?"
+ ],
+ "webpack:///./app/src/ui/branches/no-pull-requests.tsx": [
+  "Sorry, I can't find that pull request!",
+  "Hang tight",
+  "You're all set!",
+  "No open pull requests in",
+  "Loading pull requests as fast as I can!",
+  "create a new branch",
+  "create a pull request"
+ ],
+ "webpack:///./app/src/ui/branches/pull-request-list.tsx": [
+  "): IFilterListGroup",
+  "Refresh the list of pull requests"
+ ],
+ "webpack:///./app/src/ui/branches/push-branch-commits.tsx": [
+  "Your branch must be published before opening a pull request.",
+  "Would you like to publish",
+  "before creating your pull request?"
+ ],
+ "webpack:///./app/src/ui/change-repository-alias/change-repository-alias-dialog.tsx": [
+  "This will not affect the original repository name on GitHub."
+ ],
+ "webpack:///./app/src/ui/changes/changes-list-filter-options.tsx": [
+  "Filter Options",
+  "Clear filters",
+  "Close"
+ ],
+ "webpack:///./app/src/ui/changes/commit-message-avatar.tsx": [
+  "repository settings",
+  "The email in your global Git config (",
+  "Ignore",
+  "Learn more",
+  "Committing as",
+  "Your Account Emails"
+ ],
+ "webpack:///./app/src/ui/changes/commit-message.tsx": [
+  "Promise",
+  "): ReadonlyArray",
+  "New",
+  "Your changes will modify your",
+  "most recent commit",
+  "Stop amending",
+  "You don't have write access to",
+  "create a fork",
+  "switch branches",
+  "The branch name",
+  "one or more rules",
+  "One or more rules",
+  "Learn more about commit signing.",
+  "Great commit summaries contain fewer than 50 characters",
+  "Place extra information in the description field.",
+  "Description",
+  "Show commit progress",
+  "Create commit"
+ ],
+ "webpack:///./app/src/ui/changes/confirm-commit-filtered-changes-dialog.tsx": [
+  "hidden changes",
+  "Do not show this message again"
+ ],
+ "webpack:///./app/src/ui/changes/continue-rebase.tsx": [
+  "Untracked files will be excluded",
+  "Continue rebase",
+  "Resolve all conflicts before continuing"
+ ],
+ "webpack:///./app/src/ui/changes/filter-changes-list.tsx": [
+  "readonly onFileSelectionChanged: (rows: ReadonlyArray",
+  "Promise",
+  "readonly selectedItems: ReadonlyArray",
+  "): IFilterListGroup",
+  "Stashed Changes",
+  "Warning:",
+  "Hidden changes will be committed.",
+  "No files match your current filters",
+  "Clear filters"
+ ],
+ "webpack:///./app/src/ui/changes/no-changes.tsx": [
+  "The current branch (",
+  "No local changes",
+  "View your stashed changes",
+  "Publish your repository to GitHub",
+  "This repository is currently only available on your local machine. By publishing it on GitHub you can share it, and collaborate with others.",
+  "Publish your branch"
+ ],
+ "webpack:///./app/src/ui/changes/oversized-files-warning.tsx": [
+  "Git LFS"
+ ],
+ "webpack:///./app/src/ui/changes/undo-commit.tsx": [
+  "Committed",
+  "Undo",
+  "Undo commit"
+ ],
+ "webpack:///./app/src/ui/check-runs/ci-check-re-run-button.tsx": [
+  "Re-run"
+ ],
+ "webpack:///./app/src/ui/check-runs/ci-check-run-no-steps.tsx": [
+  "There are no steps to display for this check.",
+  "View check details"
+ ],
+ "webpack:///./app/src/ui/check-runs/ci-check-run-popover.tsx": [
+  "Stand By",
+  "Check runs incoming!",
+  "Checks Summary",
+  "Some checks haven't completed yet",
+  "All checks have failed",
+  "All checks have passed",
+  "Some checks were not successful"
+ ],
+ "webpack:///./app/src/ui/check-runs/ci-check-run-rerun-dialog.tsx": [
+  "readonly nonRerunnable: ReadonlyArray",
+  "Please wait",
+  "Determining which checks can be re-run."
+ ],
+ "webpack:///./app/src/ui/checkout/confirm-checkout-commit.tsx": [
+  "Do not show this message again"
+ ],
+ "webpack:///./app/src/ui/choose-fork-settings/choose-fork-settings-dialog.tsx": [
+  "How are you planning to use this fork?",
+  "This repository is a fork. How do you plan to use it?"
+ ],
+ "webpack:///./app/src/ui/cli-action/test-cli-action-dialog.tsx": [
+  "Open repository",
+  "Clone URL",
+  "Dispatch CLI Action",
+  "Path",
+  "/path/to/repository",
+  "URL",
+  "https://github.com/desktop/desktop",
+  "Branch (optional)",
+  "main"
+ ],
+ "webpack:///./app/src/ui/clone-repository/clone-generic-repository.tsx": [
+  "Promise",
+  "Repository URL or GitHub username and repository",
+  "hubot/cool-repo",
+  "Choose…",
+  "URL or username/repository",
+  "repository path"
+ ],
+ "webpack:///./app/src/ui/clone-repository/clone-github-repository.tsx": [
+  "Promise",
+  "Choose…",
+  "repository path"
+ ],
+ "webpack:///./app/src/ui/clone-repository/clone-repository.tsx": [
+  "GitHub",
+  "URL",
+  "Sign in to your GitHub.com account to access your repositories."
+ ],
+ "webpack:///./app/src/ui/clone-repository/cloneable-repository-filter-list.tsx": [
+  "Archived",
+  "Refresh this list",
+  "Refresh the list of repositories"
+ ],
+ "webpack:///./app/src/ui/commit-message/commit-message-dialog.tsx": [
+  "Promise"
+ ],
+ "webpack:///./app/src/ui/copilot-app/copilot-app-not-found-dialog.tsx": [
+  "downloading GitHub Copilot",
+  "Preferences",
+  "GitHub Copilot"
+ ],
+ "webpack:///./app/src/ui/copilot/copilot-disclaimer.tsx": [
+  "Learn more about Copilot in GitHub Desktop.",
+  "GitHub Copilot"
+ ],
+ "webpack:///./app/src/ui/copilot/edit-byok-model-dialog.tsx": [
+  "The friendly name shown in the Copilot model picker.",
+  "The exact name your provider expects (e.g.",
+  "gpt-4o",
+  "llama3",
+  "Default (provider's choice)",
+  "Default",
+  "GPT-4o"
+ ],
+ "webpack:///./app/src/ui/copilot/edit-byok-provider-dialog.tsx": [
+  "Provider",
+  "OpenAI / OpenAI-compatible",
+  "Azure",
+  "Anthropic",
+  "Chat completions (default)",
+  "Responses (GPT-5 series)",
+  "API key",
+  "Bearer token",
+  "None",
+  "No credentials will be sent with requests to this provider.",
+  "Models",
+  "No models yet. Add at least one to use this provider.",
+  "Name",
+  "My provider",
+  "Type",
+  "openai",
+  "azure",
+  "anthropic",
+  "completions",
+  "responses",
+  "Authentication",
+  "apiKey",
+  "bearer",
+  "none"
+ ],
+ "webpack:///./app/src/ui/create-branch/create-branch-dialog.tsx": [
+  "readonly cachedRepoRulesets: ReadonlyMap",
+  "Your new branch will be based on your currently checked out branch (",
+  "fork behavior settings",
+  "default branch",
+  "Name",
+  "Create branch based on…"
+ ],
+ "webpack:///./app/src/ui/create-tag/create-tag-dialog.tsx": [
+  "A tag named",
+  "already exists",
+  "Name"
+ ],
+ "webpack:///./app/src/ui/delete-branch/delete-branch-dialog.tsx": [
+  "Delete branch",
+  "This action cannot be undone.",
+  "Yes, delete this branch on the remote"
+ ],
+ "webpack:///./app/src/ui/delete-branch/delete-pull-request-dialog.tsx": [
+  "This branch may have an open pull request associated with it."
+ ],
+ "webpack:///./app/src/ui/delete-branch/delete-remote-branch-dialog.tsx": [
+  "Delete remote branch",
+  "This action cannot be undone."
+ ],
+ "webpack:///./app/src/ui/dialog/dialog.tsx": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "0 && tabIndex"
+ ],
+ "webpack:///./app/src/ui/dialog/header.tsx": [
+  "Close"
+ ],
+ "webpack:///./app/src/ui/diff/binary-file.tsx": [
+  "This binary file has changed.",
+  "Open file in external program."
+ ],
+ "webpack:///./app/src/ui/diff/diff-contents-warning.tsx": [
+  "Learn more about bidirectional Unicode characters",
+  "Git is configured to convert them"
+ ],
+ "webpack:///./app/src/ui/diff/diff-explorer.ts": [
+  "= h.unifiedDiffStart && index"
+ ],
+ "webpack:///./app/src/ui/diff/diff-header.tsx": [
+  "Promise"
+ ],
+ "webpack:///./app/src/ui/diff/diff-helpers.tsx": [
+  "| IDiffRowDeleted",
+  "| IDiffRowModified"
+ ],
+ "webpack:///./app/src/ui/diff/diff-options.tsx": [
+  "Diff display",
+  "Split",
+  "Whitespace",
+  "Unified"
+ ],
+ "webpack:///./app/src/ui/diff/diff-search-input.tsx": [
+  "Search…"
+ ],
+ "webpack:///./app/src/ui/diff/image-diffs/deleted-image-diff.tsx": [
+  "Deleted"
+ ],
+ "webpack:///./app/src/ui/diff/image-diffs/modified-image-diff.tsx": [
+  "2-up",
+  "Swipe",
+  "Onion Skin",
+  "Difference"
+ ],
+ "webpack:///./app/src/ui/diff/image-diffs/new-image-diff.tsx": [
+  "Added"
+ ],
+ "webpack:///./app/src/ui/diff/image-diffs/two-up.tsx": [
+  "Deleted",
+  "W:",
+  "H:",
+  "Size:",
+  "Added"
+ ],
+ "webpack:///./app/src/ui/diff/index.tsx": [
+  "The diff is too large to be displayed by default.",
+  "The diff is too large to be displayed.",
+  "The file is empty",
+  "The file was renamed and includes changes.",
+  "The file was renamed but not changed",
+  "The file is in conflict and must be resolved via the command line.",
+  "Only whitespace changes found",
+  "No content changes found"
+ ],
+ "webpack:///./app/src/ui/diff/side-by-side-diff-row.tsx": [
+  "No newline at end of file",
+  "Line"
+ ],
+ "webpack:///./app/src/ui/diff/side-by-side-diff.tsx": [
+  "getHunkKeyIndex(key)"
+ ],
+ "webpack:///./app/src/ui/diff/submodule-diff.tsx": [
+  "Submodule changes",
+  "Open this submodule on GitHub Desktop",
+  "You can open this submodule on GitHub Desktop as a normal repository to manage and commit any changes in it."
+ ],
+ "webpack:///./app/src/ui/diff/syntax-highlighting/index.ts": [
+  "readonly newLineFilter: Array",
+  "readonly newContents: ReadonlyArray"
+ ],
+ "webpack:///./app/src/ui/diff/whitespace-hint-popover.tsx": [
+  "Show whitespace changes?",
+  "Selecting lines is disabled when hiding whitespace changes."
+ ],
+ "webpack:///./app/src/ui/discard-changes/discard-changes-dialog.tsx": [
+  "Are you sure you want to discard all changes to:",
+  "Do not show this message again"
+ ],
+ "webpack:///./app/src/ui/discard-changes/discard-changes-retry-dialog.tsx": [
+  "Common reasons are:",
+  "Restricted access to move the file(s).",
+  "Do not show this message again"
+ ],
+ "webpack:///./app/src/ui/discard-changes/discard-selection-dialog.tsx": [
+  "Are you sure you want to discard the selected changes to:",
+  "Do not show this message again"
+ ],
+ "webpack:///./app/src/ui/dispatcher/dispatcher.ts": [
+  "Promise",
+  "): Promise",
+  "AppMenu): Promise"
+ ],
+ "webpack:///./app/src/ui/dispatcher/error-handlers.ts": [
+  ".*?) —+[\\s\\S]*?locations:(?"
+ ],
+ "webpack:///./app/src/ui/drag-elements/commit-drag-element.tsx": [
+  "readonly accounts: ReadonlyArray",
+  "Copy to",
+  "'Insert here'"
+ ],
+ "webpack:///./app/src/ui/forks/create-fork-dialog.tsx": [
+  "creating the fork manually on GitHub",
+  "Error details",
+  "Do you want to fork this repository?"
+ ],
+ "webpack:///./app/src/ui/generate-commit-message/generate-commit-message-override-warning.tsx": [
+  "Copilot Instructions",
+  "Commit message override",
+  "Do not show this message again"
+ ],
+ "webpack:///./app/src/ui/generic-git-auth/generic-git-auth.tsx": [
+  "the password for the user",
+  "integration docs",
+  "Username",
+  "Password"
+ ],
+ "webpack:///./app/src/ui/history/commit-list-item.tsx": [
+  "readonly emoji: Map"
+ ],
+ "webpack:///./app/src/ui/history/commit-list.tsx": [
+  "readonly accounts: ReadonlyArray",
+  "): ReadonlyArray",
+  "Date:",
+  "Use",
+  "Press",
+  "to confirm.",
+  "0 && row"
+ ],
+ "webpack:///./app/src/ui/history/compare.tsx": [
+  "readonly commitLookup: Map",
+  "readonly localCommitSHAs: ReadonlyArray",
+  "readonly accounts: ReadonlyArray",
+  "The compared branch (",
+  "Your branch is up to date with the compared branch ("
+ ],
+ "webpack:///./app/src/ui/history/expandable-commit-summary.tsx": [
+  "readonly shasInDiff: ReadonlyArray"
+ ],
+ "webpack:///./app/src/ui/history/merge-call-to-action-with-conflicts.tsx": [
+  "This will update",
+  "This will merge",
+  "Unable to start rebase. Check you have chosen a valid branch.",
+  "Unable to merge unrelated histories in this repository",
+  "There will be"
+ ],
+ "webpack:///./app/src/ui/history/selected-commits.tsx": [
+  "readonly selectedCommits: ReadonlyArray",
+  "readonly shasInDiff: ReadonlyArray",
+  "readonly localCommitSHAs: ReadonlyArray",
+  "No files in commit",
+  "Unable to display diff when multiple non-consecutive selected.",
+  "You can:",
+  "Drag the commits to the branch menu to cherry-pick them.",
+  "Drag the commits to squash or reorder them.",
+  "Right click on multiple commits to see options.",
+  "No commit selected",
+  "Selected commit file list"
+ ],
+ "webpack:///./app/src/ui/history/unreachable-commits-dialog.tsx": [
+  "Unreachable",
+  "Reachable",
+  "Learn more about unreachable commits."
+ ],
+ "webpack:///./app/src/ui/invalidated-token/invalidated-token.tsx": [
+  ". Do you want to sign in again?"
+ ],
+ "webpack:///./app/src/ui/lfs/attribute-mismatch.tsx": [
+  "your global git config"
+ ],
+ "webpack:///./app/src/ui/lfs/initialize-lfs.tsx": [
+  "Git LFS",
+  "Initialize Git LFS"
+ ],
+ "webpack:///./app/src/ui/lib/augmented-filter-list.tsx": [
+  "interface IAugmentedSectionFilterListProps",
+  "readonly selectedRows: ReadonlyArray",
+  "extends React.Component"
+ ],
+ "webpack:///./app/src/ui/lib/authentication-form.tsx": [
+  "Sign in using your browser"
+ ],
+ "webpack:///./app/src/ui/lib/author-input/author-input.tsx": [
+  "Co-Authors&nbsp;",
+  "@username"
+ ],
+ "webpack:///./app/src/ui/lib/avatar-stack.tsx": [
+  "readonly accounts: ReadonlyArray"
+ ],
+ "webpack:///./app/src/ui/lib/branch-name-rule-validation.tsx": [
+  "): Promise"
+ ],
+ "webpack:///./app/src/ui/lib/branch-name-warnings.tsx": [
+  "This branch is tracking",
+  "A branch named",
+  "already exists on the remote."
+ ],
+ "webpack:///./app/src/ui/lib/button.tsx": [
+  "and"
+ ],
+ "webpack:///./app/src/ui/lib/config-lock-file-exists.tsx": [
+  "delete the lock file"
+ ],
+ "webpack:///./app/src/ui/lib/configure-git-user.tsx": [
+  "Example commit",
+  "github-account",
+  "Configure manually",
+  "git-config",
+  "Email",
+  "your-email@example.com",
+  "Name",
+  "Your Name"
+ ],
+ "webpack:///./app/src/ui/lib/conflicts/render-functions.tsx": [
+  "All conflicts resolved",
+  "Open in command line,"
+ ],
+ "webpack:///./app/src/ui/lib/conflicts/unmerged-file.tsx": [
+  "Undo",
+  "Resolve"
+ ],
+ "webpack:///./app/src/ui/lib/copilot-model-picker.tsx": [
+  "readonly byokProviders: ReadonlyArray",
+  "): ReadonlyArray",
+  "No models found.",
+  "Configure custom providers…"
+ ],
+ "webpack:///./app/src/ui/lib/enterprise-server-confirmation.tsx": [
+  "Git is requesting permission to sign in to this server:",
+  "Only continue if you recognize and trust this server."
+ ],
+ "webpack:///./app/src/ui/lib/enterprise-server-entry.tsx": [
+  "Enterprise address",
+  "https://example.ghe.com"
+ ],
+ "webpack:///./app/src/ui/lib/expiring-operation-cache.ts": [
+  "(item: unknown | Promise",
+  "): item is Promise",
+  "Promise"
+ ],
+ "webpack:///./app/src/ui/lib/git-config-user-form.tsx": [
+  "Name",
+  "Email"
+ ],
+ "webpack:///./app/src/ui/lib/git-email-not-found-warning.tsx": [
+  "Learn more."
+ ],
+ "webpack:///./app/src/ui/lib/git-perf.ts": [
+  "Promise",
+  "): Promise"
+ ],
+ "webpack:///./app/src/ui/lib/list/section-list-selection.ts": [
+  "= 0 && i"
+ ],
+ "webpack:///./app/src/ui/lib/list/section-list.tsx": [
+  "): ReadonlyArray"
+ ],
+ "webpack:///./app/src/ui/lib/list/selection.ts": [
+  "= 0 && i"
+ ],
+ "webpack:///./app/src/ui/lib/observable-ref.ts": [
+  "(current?: T): ObservableRef"
+ ],
+ "webpack:///./app/src/ui/lib/password-text-box.tsx": [
+  "Toggle password visibility"
+ ],
+ "webpack:///./app/src/ui/lib/path-text.tsx": [
+  "m"
+ ],
+ "webpack:///./app/src/ui/lib/popover-dropdown.tsx": [
+  "Close"
+ ],
+ "webpack:///./app/src/ui/lib/radio-button.tsx": [
+  "extends React.Component"
+ ],
+ "webpack:///./app/src/ui/lib/radio-group.tsx": [
+  "extends React.Component"
+ ],
+ "webpack:///./app/src/ui/lib/ref-name-text-box.tsx": [
+  "is not a valid name.",
+  "Spaces and invalid characters have been replaced by hyphens."
+ ],
+ "webpack:///./app/src/ui/lib/repository-path.tsx": [
+  "Invalid characters have been replaced by hyphens.",
+  "Choose…"
+ ],
+ "webpack:///./app/src/ui/lib/section-filter-list.tsx": [
+  "| IFlattenedItem",
+  "interface ISectionFilterListRowHeightInfo",
+  "extends React.Component"
+ ],
+ "webpack:///./app/src/ui/lib/sign-in.tsx": [
+  "return (",
+  "const confirmation = state.isUnrecognizedEnterpriseServer ? ("
+ ],
+ "webpack:///./app/src/ui/lib/text-box.tsx": [
+  "Clear",
+  "Input cleared"
+ ],
+ "webpack:///./app/src/ui/lib/tooltip.tsx": [
+  "extends React.Component"
+ ],
+ "webpack:///./app/src/ui/lib/vertical-segmented-control/vertical-segmented-control.tsx": [
+  "extends React.Component"
+ ],
+ "webpack:///./app/src/ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx": [
+  "You can stash your changes now and recover them afterwards.",
+  "Error"
+ ],
+ "webpack:///./app/src/ui/main-process-proxy.ts": [
+  "Promise"
+ ],
+ "webpack:///./app/src/ui/merge-conflicts/commit-conflicts-warning.tsx": [
+  "Are you sure you want to commit these conflicted files?"
+ ],
+ "webpack:///./app/src/ui/missing-repository.tsx": [
+  "Locate…",
+  "Clone Again",
+  "Remove",
+  "The Git repository at",
+  "Check&nbsp;again."
+ ],
+ "webpack:///./app/src/ui/move-to-applications-folder.tsx": [
+  "Move GitHub Desktop to the Applications folder?",
+  "Do not show this message again"
+ ],
+ "webpack:///./app/src/ui/multi-commit-operation/base-multi-commit-operation.tsx": [
+  "Promise"
+ ],
+ "webpack:///./app/src/ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx": [
+  "Checking for ability to merge automatically...",
+  "This will merge",
+  "Unable to merge unrelated histories in this repository",
+  "There will be"
+ ],
+ "webpack:///./app/src/ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx": [
+  "Rebase",
+  "Checking for ability to rebase automatically…",
+  "Unable to start rebase. Check you have chosen a valid branch.",
+  "0 && commitsAheadCount",
+  "This will fast-forward",
+  "by",
+  "This will update"
+ ],
+ "webpack:///./app/src/ui/multi-commit-operation/dialog/confirm-abort-dialog.tsx": [
+  "Promise"
+ ],
+ "webpack:///./app/src/ui/multi-commit-operation/dialog/conflicts-dialog.tsx": [
+  "Promise",
+  "All resolutions have been undone.",
+  "All conflicted files have been resolved.",
+  "New"
+ ],
+ "webpack:///./app/src/ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx": [
+  "readonly copilotResolutions: ReadonlyArray",
+  "No Copilot resolution available for this file.",
+  "Unable to load the diff for this file."
+ ],
+ "webpack:///./app/src/ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx": [
+  "Promise",
+  "No conflicts remaining",
+  "Summary",
+  "Changes",
+  "Switch to manual",
+  "Configure Copilot in app settings"
+ ],
+ "webpack:///./app/src/ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx": [
+  "): ReadonlyArray",
+  "Stop"
+ ],
+ "webpack:///./app/src/ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx": [
+  "Merging",
+  "into",
+  "Rebasing",
+  "onto",
+  "Cherry-picking from",
+  "Squashing into",
+  "Reordering",
+  "Resolution summary",
+  "Context",
+  "local only",
+  "Copilot conflict resolution summary"
+ ],
+ "webpack:///./app/src/ui/multi-commit-operation/dialog/warn-force-push-dialog.tsx": [
+  "Do not show this message again"
+ ],
+ "webpack:///./app/src/ui/no-repositories/create-tutorial-repository-dialog.tsx": [
+  "Start tutorial"
+ ],
+ "webpack:///./app/src/ui/no-repositories/no-repositories-view.tsx": [
+  "Let's get started!",
+  "Add a repository to GitHub Desktop to start collaborating",
+  "ProTip!"
+ ],
+ "webpack:///./app/src/ui/notifications/pull-request-checks-failed.tsx": [
+  "Stand By",
+  "Check run steps incoming!"
+ ],
+ "webpack:///./app/src/ui/notifications/pull-request-comment-like.tsx": [
+  "Pull request markdown comment"
+ ],
+ "webpack:///./app/src/ui/octicons/icon-preview-dialog.tsx": [
+  "Icon Preview"
+ ],
+ "webpack:///./app/src/ui/octicons/octicon.tsx": [
+  "parseInt(h, 10)) as Array",
+  "(naturalHeight"
+ ],
+ "webpack:///./app/src/ui/open-pull-request/open-pull-request-dialog.tsx": [
+  "and",
+  "There are no changes.",
+  "Could not find a default branch to compare against.",
+  "Select a base branch above."
+ ],
+ "webpack:///./app/src/ui/open-pull-request/open-pull-request-header.tsx": [
+  "Sorry, I can't find that remote branch.",
+  "You can only open pull requests against remote branches.",
+  "Lines changed:"
+ ],
+ "webpack:///./app/src/ui/open-pull-request/pull-request-files-changed.tsx": [
+  "Showing changes from all commits",
+  "Pull request file list"
+ ],
+ "webpack:///./app/src/ui/open-pull-request/pull-request-merge-status.tsx": [
+  "Checking mergeability&hellip;",
+  "Error checking merge status.",
+  "Able to merge.",
+  "Can't automatically merge."
+ ],
+ "webpack:///./app/src/ui/open-with-external-editor/open-with-external-editor.tsx": [
+  "Promise",
+  "Select an editor"
+ ],
+ "webpack:///./app/src/ui/preferences/accessibility.tsx": [
+  "Accessibility",
+  "This is an example link",
+  "Underline links",
+  "Show check marks in the diff"
+ ],
+ "webpack:///./app/src/ui/preferences/accounts.tsx": [
+  "GitHub.com",
+  "Add GitHub.com account",
+  "GitHub Enterprise",
+  "Add GitHub Enterprise account",
+  "Sign in to your GitHub.com account to access your repositories."
+ ],
+ "webpack:///./app/src/ui/preferences/advanced.tsx": [
+  "usage stats",
+  "Background updates",
+  "Usage",
+  "Network and credentials",
+  "Show status icons in the repository list",
+  "Use system OpenSSH (recommended)"
+ ],
+ "webpack:///./app/src/ui/preferences/appearance.tsx": [
+  "Light",
+  "Dark",
+  "System",
+  "Loading system theme",
+  "Theme",
+  "Formatting",
+  "Miscellaneous",
+  "Prefer absolute dates over relative",
+  "Always show worktree list"
+ ],
+ "webpack:///./app/src/ui/preferences/copilot-custom-providers-dialog.tsx": [
+  "Local"
+ ],
+ "webpack:///./app/src/ui/preferences/copilot-model-selection-info.tsx": [
+  "Show credit costs"
+ ],
+ "webpack:///./app/src/ui/preferences/copilot-user-settings.tsx": [
+  "Loading available models…",
+  "No Copilot models available.",
+  "custom instructions",
+  "Learn more about generating commit messages.",
+  "Model changes apply to future conflict resolutions."
+ ],
+ "webpack:///./app/src/ui/preferences/copilot.tsx": [
+  "readonly byokProviders: ReadonlyArray",
+  "Checking Copilot access…"
+ ],
+ "webpack:///./app/src/ui/preferences/custom-integration-form.tsx": [
+  "Choose…",
+  "Path",
+  "Path to executable",
+  "Arguments",
+  "Command line arguments"
+ ],
+ "webpack:///./app/src/ui/preferences/git.tsx": [
+  "Author",
+  "Default branch",
+  "Hooks",
+  "Default branch name for new repositories",
+  "GitHub's default branch name is",
+  "main",
+  "master",
+  "edit your global Git config file",
+  "Load Git hook environment variables from shell",
+  "Cache Git hook environment variables"
+ ],
+ "webpack:///./app/src/ui/preferences/integrations.tsx": [
+  "GitHub Copilot",
+  "Learn more about GitHub Copilot",
+  "Choose…",
+  "Applications",
+  "Shell",
+  "External editor",
+  "App location"
+ ],
+ "webpack:///./app/src/ui/preferences/notifications.tsx": [
+  "Notifications",
+  "grant permission",
+  "Notifications Settings",
+  "Enable notifications"
+ ],
+ "webpack:///./app/src/ui/preferences/preferences.tsx": [
+  "Accounts",
+  "Integrations",
+  "Copilot",
+  "Git",
+  "Appearance",
+  "Notifications",
+  "Prompts",
+  "Advanced",
+  "Accessibility"
+ ],
+ "webpack:///./app/src/ui/preferences/prompts.tsx": [
+  "If I have changes and I switch branches...",
+  "Show a confirmation dialog before...",
+  "Commit Length",
+  "Committing changes hidden by filter",
+  "Removing repositories",
+  "Discarding changes",
+  "Discarding changes permanently",
+  "Discarding stash",
+  "Checking out a commit",
+  "Force pushing",
+  "Undo commit",
+  "Overriding commit message with generated message",
+  "Removing worktrees",
+  "Show commit length warning"
+ ],
+ "webpack:///./app/src/ui/preferences/snapshot-card.tsx": [
+  ") : showMonthlyResetFallback ? (",
+  "(resets monthly)",
+  "Configure…",
+  "Loading Copilot usage…",
+  "No Copilot usage data available yet."
+ ],
+ "webpack:///./app/src/ui/preferences/test-copilot-snapshot-card-dialog.tsx": [
+  "): Pick",
+  "AI credits preset",
+  "Rate limit preset",
+  "Fake account",
+  "(event: React.FormEvent",
+  "Test Copilot Snapshot Card",
+  "Login",
+  "Name",
+  "Endpoint",
+  "Avatar URL",
+  "Enabled",
+  "Token-based billing",
+  "Unlimited",
+  "Entitlement requests",
+  "Used requests",
+  "Remaining percentage",
+  "Overage",
+  "Reset date",
+  "2026-07-10T12:00:00Z",
+  "Usage allowed with exhausted quota",
+  "Overage allowed with exhausted quota"
+ ],
+ "webpack:///./app/src/ui/preferences/test-token-expiration-dialog.tsx": [
+  "readonly dispatcher: Pick",
+  "Sign in to an account with a refreshable token to test expiration.",
+  "Expiration (local time)",
+  "Reset override",
+  "Reload details",
+  "Test Token Expiration",
+  "Account"
+ ],
+ "webpack:///./app/src/ui/publish-repository/publish-repository.tsx": [
+  "None",
+  "Keep this code private",
+  "Organization",
+  "Name",
+  "Description"
+ ],
+ "webpack:///./app/src/ui/publish-repository/publish.tsx": [
+  "Sign in to your GitHub.com account to publish your repository."
+ ],
+ "webpack:///./app/src/ui/pull-request-quick-view.tsx": [
+  "Review requested",
+  "View on GitHub",
+  "Pull request markdown body"
+ ],
+ "webpack:///./app/src/ui/rebase/confirm-force-push.tsx": [
+  "Are you sure you want to force push?",
+  "Do not show this message again"
+ ],
+ "webpack:///./app/src/ui/release-notes/release-notes-dialog.tsx": [
+  "readonly newReleases: ReadonlyArray",
+  "Close",
+  "View all release notes",
+  "Release notes generated from markdown"
+ ],
+ "webpack:///./app/src/ui/remove-repository/confirm-remove-repository.tsx": [
+  "Promise",
+  "The repository will be removed from GitHub Desktop:"
+ ],
+ "webpack:///./app/src/ui/rename-branch/rename-branch-dialog.tsx": [
+  "readonly cachedRepoRulesets: ReadonlyMap",
+  "Name"
+ ],
+ "webpack:///./app/src/ui/repositories-list/group-repositories.ts": [
+  "): ReadonlyArray"
+ ],
+ "webpack:///./app/src/ui/repositories-list/repositories-list.tsx": [
+  "readonly recentRepositories: ReadonlyArray",
+  "Full Name:",
+  "Path:",
+  "Add",
+  "Sorry, I can't find that repository"
+ ],
+ "webpack:///./app/src/ui/repositories-list/repository-list-item.tsx": [
+  "There are uncommitted changes in this repository"
+ ],
+ "webpack:///./app/src/ui/repository-account/confirm-account-sign-out.tsx": [
+  "Clear repository account assignments"
+ ],
+ "webpack:///./app/src/ui/repository-account/repository-account-dialog.tsx": [
+  "Choose another account",
+  "Choose an account",
+  "Sign in to another account",
+  "Repository account",
+  "Account"
+ ],
+ "webpack:///./app/src/ui/repository-rules/repo-rules-failure-list.tsx": [
+  "View all rulesets for this branch."
+ ],
+ "webpack:///./app/src/ui/repository-settings/fork-contribution-target-description.tsx": [
+  "Pull requests targeting",
+  "Issues will be created in",
+  "\"View on GitHub\" will open",
+  "'s default branch."
+ ],
+ "webpack:///./app/src/ui/repository-settings/fork-settings.tsx": [
+  "I'll be using this fork…"
+ ],
+ "webpack:///./app/src/ui/repository-settings/git-config.tsx": [
+  "For this repository I wish to"
+ ],
+ "webpack:///./app/src/ui/repository-settings/git-ignore.tsx": [
+  "Editing",
+  ".gitignore",
+  "Learn more about gitignore files",
+  "Ignored files"
+ ],
+ "webpack:///./app/src/ui/repository-settings/no-remote.tsx": [
+  "Learn more about remote repositories."
+ ],
+ "webpack:///./app/src/ui/repository-settings/remote.tsx": [
+  "Remote URL"
+ ],
+ "webpack:///./app/src/ui/repository-settings/repository-settings.tsx": [
+  "Remote",
+  "None (unassigned)",
+  "Account"
+ ],
+ "webpack:///./app/src/ui/repository.tsx": [
+  "Changes",
+  "History",
+  "Repository sidebar"
+ ],
+ "webpack:///./app/src/ui/resizable/resizable.tsx": [
+  "Resize handle"
+ ],
+ "webpack:///./app/src/ui/secret-scanning/push-protection-error-dialog.tsx": [
+  "Promise",
+  "Secret Scanning",
+  "removing the secret from your commit and commit history.",
+  "Exposing this secret can allow someone to:",
+  "Verify the identity of the secret(s)",
+  "Know which resources the secret(s) can access",
+  "Act on behalf of the secret's owner",
+  "Push the secret(s) to this repository without being blocked",
+  "Bypass",
+  "Secrets"
+ ],
+ "webpack:///./app/src/ui/sign-in/sign-in.tsx": [
+  "Sign in as",
+  "to continue.",
+  "Enterprise address",
+  "https://example.ghe.com"
+ ],
+ "webpack:///./app/src/ui/ssh/add-ssh-host.tsx": [
+  "Are you sure you want to continue connecting?",
+  "SSH Host"
+ ],
+ "webpack:///./app/src/ui/ssh/ssh-key-passphrase.tsx": [
+  "SSH Key Passphrase",
+  "Remember passphrase"
+ ],
+ "webpack:///./app/src/ui/ssh/ssh-user-password.tsx": [
+  "SSH User Password",
+  "Remember password"
+ ],
+ "webpack:///./app/src/ui/stash-changes/stash-and-switch-branch-dialog.tsx": [
+  "You have changes on this branch. What would you like to do with them?"
+ ],
+ "webpack:///./app/src/ui/stashing/confirm-discard-stash.tsx": [
+  "Are you sure you want to discard these stashed changes?",
+  "Do not show this message again"
+ ],
+ "webpack:///./app/src/ui/stashing/stash-diff-header.tsx": [
+  "Stashed changes",
+  "Restore"
+ ],
+ "webpack:///./app/src/ui/stashing/stash-diff-viewer.tsx": [
+  "Stash file list"
+ ],
+ "webpack:///./app/src/ui/terms-and-conditions/terms-and-conditions.tsx": [
+  "Connecting to GitHub",
+  "Open Source Licenses and Notices",
+  "contact",
+  "GitHub's Logos",
+  "logos",
+  "Privacy",
+  "GitHub Privacy Statement",
+  "Additional Services",
+  "Auto-Update Services",
+  "Disclaimers and Limitations of Liability",
+  "Miscellanea",
+  "Creative Commons Attribution license",
+  "support@github.com",
+  "GitHub Open Source Applications Terms and Conditions"
+ ],
+ "webpack:///./app/src/ui/test-notifications/test-notifications.tsx": [
+  "readonly reviews: ReadonlyArray",
+  "readonly comments: ReadonlyArray",
+  "readonly selectedRows: ReadonlyArray",
+  "grant permission",
+  "Notifications Settings",
+  "Select the type of notification to display:",
+  "Done!",
+  "No pull requests found",
+  "No reviews found",
+  "Reviews:",
+  "No comments found",
+  "Comments:",
+  "by",
+  "Review without body",
+  "Test Notifications"
+ ],
+ "webpack:///./app/src/ui/thank-you/thank-you.tsx": [
+  "readonly userContributions: ReadonlyArray",
+  "You contributed:"
+ ],
+ "webpack:///./app/src/ui/toolbar/branch-dropdown.tsx": [
+  "Currently on a detached HEAD",
+  "Detached HEAD",
+  "Rebasing branch",
+  "Current branch dropdown button"
+ ],
+ "webpack:///./app/src/ui/toolbar/push-pull-button-dropdown.tsx": [
+  "Warning:"
+ ],
+ "webpack:///./app/src/ui/toolbar/push-pull-button.tsx": [
+  "Last fetched",
+  "Push pull button",
+  "Publish repository",
+  "Publish this repository to GitHub",
+  "Publish branch"
+ ],
+ "webpack:///./app/src/ui/toolbar/revert-progress.tsx": [
+  "Reverting…",
+  "Revert progress button"
+ ],
+ "webpack:///./app/src/ui/toolbar/worktree-dropdown.tsx": [
+  "Current worktree dropdown button"
+ ],
+ "webpack:///./app/src/ui/tutorial/done.tsx": [
+  "const PlusOcticon =",
+  "const FileDirectoryOcticon =",
+  "You're done!",
+  "Hands clapping",
+  "Explore projects on GitHub",
+  "Contribute to a project that interests you",
+  "Create a new repository",
+  "Get started on a brand new project",
+  "Add a local repository",
+  "Work on an existing project in GitHub Desktop"
+ ],
+ "webpack:///./app/src/ui/tutorial/tutorial-panel.tsx": [
+  "Get started",
+  "Atom",
+  ", but feel free to use any.",
+  "I have an editor",
+  "README.md",
+  "Skip",
+  "Partially checked check list",
+  "Open the Atom website"
+ ],
+ "webpack:///./app/src/ui/tutorial/welcome.tsx": [
+  "Welcome to GitHub Desktop",
+  "Git",
+  "is the version control system.",
+  "GitHub",
+  "GitHub Desktop",
+  "Html syntax icon",
+  "People with discussion bubbles overhead",
+  "Server stack with cloud"
+ ],
+ "webpack:///./app/src/ui/ui-view.tsx": [
+  "and"
+ ],
+ "webpack:///./app/src/ui/undo/warn-local-changes-before-undo.tsx": [
+  "Do you want to continue anyway?",
+  "Do not show this message again"
+ ],
+ "webpack:///./app/src/ui/untrusted-certificate/untrusted-certificate.tsx": [
+  "This may indicate attackers are trying to steal your data.",
+  "In some cases, this may be expected. For example:",
+  "If this is a GitHub Enterprise trial."
+ ],
+ "webpack:///./app/src/ui/upstream-already-exists/upstream-already-exists.tsx": [
+  "The repository",
+  ", but its",
+  "Current:",
+  "Expected:",
+  "Would you like to update the remote to use the expected URL?"
+ ],
+ "webpack:///./app/src/ui/welcome/configure-git.tsx": [
+  "Configure Git",
+  "Cancel"
+ ],
+ "webpack:///./app/src/ui/welcome/sign-in-enterprise.tsx": [
+  "Sign in to your GitHub Enterprise",
+  "Cancel"
+ ],
+ "webpack:///./app/src/ui/welcome/start.tsx": [
+  "Welcome to",
+  "GitHub Desktop",
+  "Cancel",
+  "Sign in to GitHub Enterprise",
+  "Create your free account.",
+  "Skip this step",
+  "Terms of Service",
+  "GitHub Privacy Statement.",
+  "Learn more about user metrics.",
+  "Welcome to GitHub Desktop"
+ ],
+ "webpack:///./app/src/ui/window/full-screen-info.tsx": [
+  "Press"
+ ],
+ "webpack:///./app/src/ui/worktrees/add-worktree-dialog.tsx": [
+  "Will check out remote branch",
+  "Will check out existing branch",
+  "Worktree will be created at"
+ ],
+ "webpack:///./app/src/ui/worktrees/delete-worktree-dialog.tsx": [
+  "Promise",
+  "The folder for the worktree",
+  "Are you sure you want to delete the worktree",
+  "Do not show this message again"
+ ],
+ "webpack:///./app/src/ui/worktrees/delete-worktree-failed-dialog.tsx": [
+  "Promise",
+  "Deleting the worktree",
+  "failed.",
+  "Would you like to forcefully delete the worktree"
+ ],
+ "webpack:///./app/src/ui/worktrees/rename-worktree-dialog.tsx": [
+  "Name"
+ ],
+ "webpack:///./app/src/ui/worktrees/worktree-list-item.tsx": [
+  "(missing)"
+ ],
+ "webpack:///./app/src/ui/worktrees/worktree-list.tsx": [
+  "No worktrees found"
+ ]
+}

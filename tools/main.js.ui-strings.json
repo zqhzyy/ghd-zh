@@ -1,0 +1,15 @@
+[
+ "): Promise",
+ "Object.entries(headers).reduce",
+ "Promise",
+ "ReturnType",
+ "currentZoom : f",
+ "function createShortcut(locations: ShortcutLocations): Promise",
+ "public readonly onBeforeRequest: AsyncListenerSet",
+ "public readonly onBeforeSendHeaders: AsyncListenerSet",
+ "public readonly onCompleted: SyncListenerSet",
+ "public readonly onErrorOccurred: SyncListenerSet",
+ "public readonly onHeadersReceived: AsyncListenerSet",
+ "public readonly onResponseStarted: SyncListenerSet",
+ "public readonly onSendHeaders: SyncListenerSet"
+]
